@@ -44,7 +44,3 @@ Through this project, I aim to gain practical experience in managing repositorie
 ## Project Status
 
 This project is currently being developed as part of my practical GitHub learning journey.
-
-
-## Project roadmap
-PRROJECT_ROADMAP.md
